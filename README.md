@@ -57,6 +57,32 @@ Add user authentication
 Enable persistent cart storage (e.g., via localStorage)
 
 
+**Author**
+
+**Dhruv Patel**
+
+GitHub: @Dhruvpatel220204
+
+Feel free to reach out for questions or collaboration.
+
+
+---
+
+###  How to Upload This to GitHub
+
+1. In your project folder (locally), create a new file named `README.md`.
+2. Copy the above content and paste it into `README.md`.
+3. Customize screenshots path or add real screenshots if available.
+4. Save the file.
+5. Push changes:
+   ```bash
+   git add README.md
+   git commit -m "Add professional README for QuickMart project"
+   git push origin main
+
+
+
+
 
 
 
